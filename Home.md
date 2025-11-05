@@ -6,4 +6,4 @@ Here you will find detailed information on how to install, configure, and effect
 
 **Please select your preferred language below:**
 
-[English](top_en) | [日本語](./ja/top.md)
+[English](#./en/top) | [[日本語|../ja/top]]
