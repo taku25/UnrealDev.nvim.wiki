@@ -14,5 +14,3 @@ This Wiki is your comprehensive guide to the **Unreal Neovim Plugin Suite**, a c
 Here you will find detailed information on how to install, configure, and effectively use each plugin, as well as guides on how they integrate to create a seamless development experience.
 
 **Please select your preferred language below:**
-
-[English](#./en/top) | [[日本語|../ja/top]]
