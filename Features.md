@@ -44,6 +44,6 @@ The actual development features are provided by the component plugins.
       * Provides syntax highlighting files for `tree-sitter-unreal-cpp` and `tree-sitter-unreal-shader`.
       * Highlights Unreal-specific macros (e.g., `UCLASS`, `UPROPERTY`) and shader files (`.ush`, `.usf`).
 
-  * **[neo-tree-unl.nvim(neo-tree-unl.nvim)]** (Explorer)
+  * **[neo-tree-unl.nvim](neo-tree-unl.nvim)** (Explorer)
 
       * Provides an IDE-like solution explorer view for `neo-tree.nvim`, understanding the structure of an Unreal project.
