@@ -23,7 +23,7 @@
 
   * `:USH start_sesstion` ➔ `:UDEV start_sesstion`
 
-各機能の詳細については、サイドバーの各プラグインのページ（例: [[UEP.nvim](https://www.google.com/search?q=UEP.nvim_ja)](https://www.google.com/search?q=UEP.nvim_ja)）を参照してください。
+各機能の詳細については、サイドバーの各プラグインのページ（[UEP.nvim](UEP.nvim_ja)...）を参照してください。
 
 ### 2. 名前が変更されたコマンド (例外)
 
