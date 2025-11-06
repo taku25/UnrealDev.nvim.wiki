@@ -32,4 +32,3 @@ config = function()
     require('ubt').setup { ... }
     require('ulg').setup { ... }
 end
-プロジェクト固
