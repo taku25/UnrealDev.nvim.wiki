@@ -8,6 +8,7 @@
 * [Installation](Installation)
 * [Configuration](Configuration)
 * [Features](Features)
+* [Command](Command)
 * [Troubleshooting](Troubleshooting)
 * [Contributing](Contributing)
 
@@ -30,6 +31,7 @@
 * [インストール](Installation_ja)
 * [設定](Configuration_ja)
 * [機能](Features_ja)
+* [コマンド](Command_ja)
 * [トラブルシューティング](Troubleshooting_ja)
 * [貢献](Contributing_ja)
 
