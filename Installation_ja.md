@@ -1,8 +1,3 @@
----
-
-### `Installation_ja.md` (インストール)
-
-```markdown
 # インストール
 
 `UnrealDev.nvim` は [lazy.nvim](https://github.com/folke/lazy.nvim) のようなモダンなプラグインマネージャーを使って簡単にインストールできるように設計されています。
@@ -83,3 +78,4 @@ return {
         -- require('ubt').setup { ... }
     end
 }
+```
