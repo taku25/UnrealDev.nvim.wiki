@@ -15,4 +15,4 @@
 
 インストール方法や詳細は、リポジトリの README を参照してください。
 
-**➡️ [blink-cmp-unreal 公式README (English) へ](httpsS://github.com/taku25/blink-cmp-unreal/blob/main/README.md)**
+**➡️ [blink-cmp-unreal 公式README (English) へ](https://github.com/taku25/blink-cmp-unreal/blob/main/README_ja.md)**
