@@ -21,7 +21,7 @@ The `UnrealDev.nvim` command system has two simple rules.
   * `:UBT build` ➔ `:UDEV build`
   * `:USH start_sesstion` ➔ `:UDEV start_sesstion`
 
-For details on each function, please refer to the individual plugin pages in the sidebar (e.g., [[UEP.nvim](https://www.google.com/search?q=UEP.nvim)](https://www.google.com/search?q=UEP.nvim)...).
+For details on each function, please refer to the individual plugin pages in the sidebar (e.g., [UEP.nvim](UEP.nvim)...).
 
 ### 2. Renamed Commands (Exceptions)
 
