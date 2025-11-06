@@ -1,6 +1,3 @@
-### `Configuration_ja.md` (設定)
-
-
 # 設定 (Configuration)
 
 `UnrealDev.nvim` は、 **[UNL.nvim](UNL.nvim_ja)** によって提供される設定システムを活用します。
