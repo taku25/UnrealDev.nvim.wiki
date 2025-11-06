@@ -15,4 +15,4 @@
 
 For installation instructions and details, please refer to the repository README.
 
-**➡️ [Go to blink-cmp-unreal Official README](httpshttps://github.com/taku25/blink-cmp-unreal/blob/main/README.md)**
+**➡️ [Go to blink-cmp-unreal Official README](https://github.com/taku25/blink-cmp-unreal/blob/main/README.md)**
