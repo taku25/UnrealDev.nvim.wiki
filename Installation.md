@@ -32,9 +32,7 @@ return {
         'taku25/UCM.nvim',
         'taku25/USH.nvim',
         'taku25/ULG.nvim',
-        'taku25/neo-tree-unl.nvim',
-        'taku25/blink-cmp-unreal',
-
+   
         -- Syntax and Parsers
         { 'taku25/USX.nvim', lazy=false }, -- Syntax highlighting
         { 
@@ -74,6 +72,7 @@ return {
     },
     
     config = function()
+        require('UnrealDev').setup({})
         -- You can configure individual plugins here
         -- require('uep').setup { ... }
         -- require('ubt').setup { ... }
