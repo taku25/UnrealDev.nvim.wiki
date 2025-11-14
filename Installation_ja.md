@@ -32,8 +32,6 @@ return {
         'taku25/UCM.nvim',
         'taku25/USH.nvim',
         'taku25/ULG.nvim',
-        'taku25/neo-tree-unl.nvim',
-        'taku25/blink-cmp-unreal',
 
         -- シンタックスとパーサー
         { 'taku25/USX.nvim', lazy=false }, -- シンタックスハイライト
@@ -73,6 +71,7 @@ return {
        }
     }
     config = function()
+        require("UnrealDev").setup({})
         -- ここで個別のプラグイン設定が可能です
         -- require('uep').setup { ... }
         -- require('ubt').setup { ... }
