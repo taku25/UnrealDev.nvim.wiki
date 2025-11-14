@@ -89,3 +89,60 @@ return {
     end
 }
 ```
+neo-tree-unl 
+```lua 
+  { -- neo-tree 本体
+    "nvim-neo-tree/neo-tree.nvim",
+    branch = "v3.x",
+    dependencies = {
+      "nvim-lua/plenary.nvim",
+      "MunifTanjim/nui.nvim",
+      "nvim-tree/nvim-web-devicons",
+      {
+         'taku25/neo-tree-unl.nvim'
+         dependencies = {
+           'taku25/UNL.nvim'
+         },
+      },
+    },
+    cmd = {
+        "Neotree",
+    },
+    -- lazy=false,
+    opts = {
+      filesystem = {
+        hijack_netrw_behavior = "open_current",
+      },
+      open_files_do_not_replace_types = {
+        "terminal",
+        "Trouble",
+        "qf",
+        "edgy",
+        "ulg-trace",
+        "ulg-general-log",
+        "unreal-log",
+        "dap_repl",
+        "dapui_console",
+        "dapui_watches",
+        "dapui_stacks",
+        "dapui_breakpoints",
+        "dapui_scopes",
+      }, -- when opening files, do not use windows containing these filetypes or buftypes
+      sources = {
+        "filesystem",
+        "buffers",
+        "git_status",
+        "neo-tree.sources.uproject",
+        "neo-tree.sources.insights",
+      },
+      source_selector = {
+        winbar = true,
+        sources = {
+          { source = "filesystem", display_name = "filesystem" },
+          { source = "uproject", display_name = "uproject" },
+          { source = "insights", display_name = "insights" },
+        },
+      },
+    },
+  }
+```
