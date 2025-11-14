@@ -6,8 +6,19 @@
 
 ### 前提条件
 
-* Neovim (v0.11.3 以降を推奨)
-* [UNL.nvim](https://github.com/taku25/UNL.nvim) (必須の依存関係です)
+  * Neovim v0.11.3 以上
+  * [**UNL.nvim**](https://www.google.com/search?q=https://github.com/taku25/UNL.nvim) (**必須**)
+  * [fd](https://github.com/sharkdp/fd) (**プロジェクトのスキャンに必須**)
+  * [rg](https://github.com/BurntSushi/ripgrep) (**プロジェクトのGrepに必須**)
+  * **オプション (完全な体験のために、導入を強く推奨):**
+      * **UI (Picker):**
+          * [telescope.nvim](https://github.com/nvim-telescope/telescope.nvim)
+          * [fzf-lua](https://github.com/ibhagwan/fzf-lua)
+      * **UI (Tree View):**
+          * [**neo-tree.nvim**](https://github.com/nvim-neo-tree/neo-tree.nvim)
+          * [**neo-tree-unl.nvim**](https://github.com/taku25/neo-tree-unl.nvim) (`:UEP tree`, `:UEP module_tree` コマンドの利用に**必須**)
+
+
 
 ### lazy.nvim を使用する場合
 
