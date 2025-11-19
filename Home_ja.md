@@ -16,6 +16,7 @@ UE開発に強力な機能を提供する一連のプラグイン群のセット
 
 * **[UNL.nvim](UNL.nvim_ja)**: (必須) すべての関連プラグインに共有機能と設定管理を提供するコアライブラリ。
 * **[UEP.nvim](UEP.nvim_ja)**: `.uproject` ファイルを解析し、インテリジェントなプロジェクトナビゲーション、ファイル検索、Grep機能を提供します。
+* **[UEA.nvim](UEA.nvim_ja) C++クラスがどのBlueprintアセットから使用されているかを検索します
 * **[UBT.nvim](UBT.nvim_ja)**: ビルドやプロジェクトファイル生成など、Unreal Build Tool (UBT) のタスクを非同期で実行します。
 * **[UCM.nvim](UCM.nvim_ja)**: Neovimから直接Unreal Engineのクラス作成（追加/削除）を管理します。
 * **[ULG.nvim](ULG.nvim_ja)**: UEのログ、ビルドログ、ライブコーディングのステータスを表示する強力なログビューアです。
