@@ -21,7 +21,7 @@ It simplifies the setup and management of a suite of powerful plugins, providing
 
 * **[UNL.nvim](UNL.nvim)**: (Required) A core library providing shared functionalities and configuration management for all related plugins.
 * **[UEP.nvim](UEP.nvim)**: Analyzes `.uproject` files for intelligent project navigation, file finding, and Grep.
-* **[[UEA.nvim](UEA.nvim)**: Searches which Blueprint assets are using a specific C++ class.
+* **[UEA.nvim](UEA.nvim)**: Searches which Blueprint assets are using a specific C++ class.
 * **[UBT.nvim](UBT.nvim)**: Asynchronously runs Unreal Build Tool (UBT) tasks like building, generating project files, and more.
 * **[UCM.nvim](UCM.nvim)**: Manages Unreal Engine class creation (Add/Delete) directly from Neovim.
 * **[ULG.nvim](ULG.nvim)**: A powerful log viewer for Unreal Engine logs, build logs, and live coding status.
