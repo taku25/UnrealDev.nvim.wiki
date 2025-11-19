@@ -15,6 +15,7 @@
 **Plugins:**
 * [UNL.nvim](UNL.nvim)
 * [UEP.nvim](UEP.nvim)
+* [UEA.nvim](UEA.nvim)
 * [UCM.nvim](UCM.nvim)
 * [ULG.nvim](ULG.nvim)
 * [UBT.nvim](UBT.nvim)
@@ -38,6 +39,7 @@
 **プラグイン:**
 * [UNL.nvim](UNL.nvim_ja)
 * [UEP.nvim](UEP.nvim_ja)
+* [UEA.nvim](UEA.nvim_ja)
 * [UCM.nvim](UCM.nvim_ja)
 * [ULG.nvim](ULG.nvim_ja)
 * [UBT.nvim](UBT.nvim_ja)
