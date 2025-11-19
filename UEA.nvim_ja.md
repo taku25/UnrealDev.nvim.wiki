@@ -16,4 +16,4 @@
 
 コマンド一覧、設定オプション、APIなどの詳細なドキュメントは、`UEA.nvim` のリポジトリを参照してください。
 
-**➡️ [[UEA.nvim 公式リポジトリへ](https://github.com/taku25/UEA.nvim)](https://github.com/taku25/UEA.nvim)**
+**➡️ [UEA.nvim 公式README (日本語) へ](https://github.com/taku25/UEA.nvim/blob/main/README_ja.md)**
