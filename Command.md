@@ -39,6 +39,8 @@ Here is a mapping table for the renamed commands:
 | `:UCM move` | **`:UDEV move_class`** |
 | `:ULG start` | **`:UDEV start_log`** |
 | `:ULG stop` | **`:UDEV stop_log`** |
+| `:UEP system_open` | **`:UDEV system_open_file`** |
+| `:UEA system_open` | **`:UDEV system_open_asset`** |
 
 -----
 
