@@ -27,6 +27,7 @@ It simplifies the setup and management of a suite of powerful plugins, providing
 * **[ULG.nvim](ULG.nvim)**: A powerful log viewer for Unreal Engine logs, build logs, and live coding status.
 * **[USH.nvim](USH.nvim)**: Interact with the Unreal Engine interactive shell (`ushell`) from within Neovim.
 * **[USX.nvim](USX.nvim)**: A dedicated syntax plugin providing enhanced highlighting for Unreal C++ and Shaders.
+* **[UNX.nvim](UNX.nvim)**: A dedicated side-panel explorer for navigating project structure, class symbols, and performance insights.
 * **[neo-tree-unl.nvim](neo-tree-unl.nvim)**: An IDE-like project explorer integration for `neo-tree.nvim`.
 * **(Dependencies)**: Includes parsers like [tree-sitter-unreal-cpp](tree-sitter-unreal-cpp) and [tree-sitter-unreal-shader](tree-sitter-unreal-shader) for accurate code parsing.
 
