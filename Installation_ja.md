@@ -43,6 +43,7 @@ return {
         'taku25/UCM.nvim',
         'taku25/USH.nvim',
         'taku25/ULG.nvim',
+        'taku25/UNX.nvim',
 
         -- シンタックスとパーサー
         { 'taku25/USX.nvim', lazy=false }, -- シンタックスハイライト
