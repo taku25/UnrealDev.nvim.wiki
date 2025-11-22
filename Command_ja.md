@@ -47,6 +47,7 @@
 | `:UNX close` | **`:UDEV explorer_close`** |
 | `:UNX toggle` | **`:UDEV explorer_toggle`** |
 | `:UNX refresh` | **`:UDEV explorer_refresh`** |
+
 -----
 
 > **Note:**
