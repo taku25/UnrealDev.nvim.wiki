@@ -43,6 +43,10 @@
 | `:ULG stop` | **`:UDEV stop_log`** |
 | `:UEP system_open` | **`:UDEV system_open_file`** |
 | `:UEA system_open` | **`:UDEV system_open_asset`** |
+| `:UNX open` | **`:UDEV explorer_open`** |
+| `:UNX close` | **`:UDEV explorer_close`** |
+| `:UNX toggle` | **`:UDEV explorer_toggle`** |
+| `:UNX refresh` | **`:UDEV explorer_refresh`** |
 -----
 
 > **Note:**
