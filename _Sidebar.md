@@ -9,7 +9,7 @@
 * [Configuration](Configuration)
 * [Features](Features)
 * [Command](Command)
-* [Usage](Usage)
+* [UsageGuide](UsageGuide)
 * [Troubleshooting](Troubleshooting)
 * [Contributing](Contributing)
 
