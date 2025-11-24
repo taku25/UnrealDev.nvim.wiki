@@ -9,6 +9,7 @@
 * [Configuration](Configuration)
 * [Features](Features)
 * [Command](Command)
+* [Usage](Usage)
 * [Troubleshooting](Troubleshooting)
 * [Contributing](Contributing)
 
@@ -35,7 +36,7 @@
 * [設定](Configuration_ja)
 * [機能](Features_ja)
 * [コマンド](Command_ja)
-* [使い方(Usage_ja)
+* [使い方](Usage_ja)
 * [トラブルシューティング](Troubleshooting_ja)
 * [貢献](Contributing_ja)
 
