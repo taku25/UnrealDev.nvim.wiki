@@ -28,6 +28,8 @@ It simplifies the setup and management of a suite of powerful plugins, providing
 * **[USH.nvim](USH.nvim)**: Interact with the Unreal Engine interactive shell (`ushell`) from within Neovim.
 * **[USX.nvim](USX.nvim)**: A dedicated syntax plugin providing enhanced highlighting for Unreal C++ and Shaders.
 * **[UNX.nvim](UNX.nvim)**: A dedicated side-panel explorer for navigating project structure, class symbols, and performance insights.
+* **[UDB.nvim](UDB.nvim)**: A debugger bridge for Unreal Engine (wraps nvim-dap).
+
 * **[neo-tree-unl.nvim](neo-tree-unl.nvim)**: An IDE-like project explorer integration for `neo-tree.nvim`.
 * **(Dependencies)**: Includes parsers like [tree-sitter-unreal-cpp](tree-sitter-unreal-cpp) and [tree-sitter-unreal-shader](tree-sitter-unreal-shader) for accurate code parsing.
 
@@ -35,6 +37,7 @@ It simplifies the setup and management of a suite of powerful plugins, providing
 
 1.  **[Installation](Installation)**: Learn how to install `UnrealDev.nvim` and its dependencies.
 2.  **[Configuration](Configuration)**: Set up the plugin and its components to fit your workflow.
-3.  **[Features](Features)**: Explore the capabilities of the bundled plugins.
+3.  **[UsageGuide](UsageGuide)**: Learn how to use the plugin commands and features.
+4.  **[Features](Features)**: Explore the capabilities of the bundled plugins.
 
 **Please select your preferred language below:**
