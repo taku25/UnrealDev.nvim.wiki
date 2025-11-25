@@ -23,6 +23,8 @@ UE開発に強力な機能を提供する一連のプラグイン群のセット
 * **[USH.nvim](USH.nvim_ja)**: UEのインタラクティブシェル (`ushell`) とNeovim内から連携します。
 * **[USX.nvim](USX.nvim_ja)**: Unreal C++ とシェーダーのための強化されたシンタックスハイライトを提供する専用プラグインです。
 * **[UNX.nvim](UNX.nvim_ja)**: プロジェクト構造、クラス シンボル、パフォーマンスの詳細をナビゲートするための専用のサイド パネル エクスプローラー。
+* **[UDB.nvim](UDB.nvim_ja)**: nvim-dap を利用した Unreal Engine 用のデバッガ。
+
 * **[neo-tree-unl.nvim](neo-tree-unl.nvim_ja)**: `neo-tree.nvim` と連携し、IDEライクなプロジェクトエクスプローラーを提供します。
 * **(依存パーサー)**: [tree-sitter-unreal-cpp](tree-sitter-unreal-cpp_ja) や [tree-sitter-unreal-shader](tree-sitter-unreal-shader_ja) など、正確なコード解析のためのパーサーを含みます。
 
@@ -30,4 +32,5 @@ UE開発に強力な機能を提供する一連のプラグイン群のセット
 
 1.  **[インストール](Installation_ja)**: `UnrealDev.nvim` とその依存関係のインストール方法を学びます。
 2.  **[設定](Configuration_ja)**: あなたのワークフローに合わせてプラグインとコンポーネントを設定します。
+3.  **[使い方](UsageGuide_ja)**: プラグインのコマンドや機能の使用方法ガイド。
 3.  **[機能](Features_ja)**: バンドルされているプラグインの機能を確認します。
