@@ -38,7 +38,12 @@ return {
 
         -- コア UnrealDev プラグイン
         { 'taku25/UNL.nvim', lazy=false}, -- 必須
-        'taku25/UEP.nvim',
+        {
+           'taku25/UEP.nvim',
+            dependencies = {
+              'kkharji/sqlite.lua',
+            },
+        }, 
         'taku25/UBT.nvim',
         'taku25/UCM.nvim',
         'taku25/USH.nvim',
