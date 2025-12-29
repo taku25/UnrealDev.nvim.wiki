@@ -8,6 +8,7 @@ The main advantage of this wrapper plugin is that you only need to add `UnrealDe
 
   * Neovim v0.11.3 or later
   * [**UNL.nvim**](https://github.com/taku25/UNL.nvim) (**Required**)
+  * [**sqlite.lua**](https://github.com/kkharji/sqlite.lua) (**Required**)
   * [fd](https://github.com/sharkdp/fd) (**Required for project scanning**)
   * [rg](https://github.com/BurntSushi/ripgrep) (**Required for project Grep**)
   * **Optional (Strongly recommended for the full experience):**
@@ -36,7 +37,12 @@ return {
 
         -- Core UnrealDev plugins
         { 'taku25/UNL.nvim', lazy=false}, -- Required
-        'taku25/UEP.nvim',
+        {
+           'taku25/UEP.nvim',
+            dependencies = {
+              'kkharji/sqlite.lua',
+            },
+        }, 
         'taku25/UBT.nvim',
         'taku25/UCM.nvim',
         'taku25/USH.nvim',
