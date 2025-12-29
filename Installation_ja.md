@@ -7,7 +7,8 @@
 ### 前提条件
 
   * Neovim v0.11.3 以上
-  * [**UNL.nvim**](https://www.google.com/search?q=https://github.com/taku25/UNL.nvim) (**必須**)
+  * [**UNL.nvim**](https://github.com/taku25/UNL.nvim) (**必須**)
+  * [**kkharji/sqlite.lua**](https://github.com/kkharji/sqlite.lua) (**必須**)
   * [fd](https://github.com/sharkdp/fd) (**プロジェクトのスキャンに必須**)
   * [rg](https://github.com/BurntSushi/ripgrep) (**プロジェクトのGrepに必須**)
   * **オプション (完全な体験のために、導入を強く推奨):**
