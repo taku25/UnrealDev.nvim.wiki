@@ -40,6 +40,8 @@ Here is a mapping table for the renamed commands:
 | `:ULG start` | **`:UDEV start_log`** |
 | `:ULG stop` | **`:UDEV stop_log`** |
 | `:UEP system_open` | **`:UDEV system_open_file`** |
+| `:UEP start` | **`:UDEV start_project`** |
+| `:UEP stop` | **`:UDEV stop_project`** |
 | `:UEA system_open` | **`:UDEV system_open_asset`** |
 | `:UNX open` | **`:UDEV explorer_open`** |
 | `:UNX close` | **`:UDEV explorer_close`** |
