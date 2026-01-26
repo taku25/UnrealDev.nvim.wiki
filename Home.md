@@ -29,8 +29,8 @@ It simplifies the setup and management of a suite of powerful plugins, providing
 * **[USX.nvim](USX.nvim)**: A dedicated syntax plugin providing enhanced highlighting for Unreal C++ and Shaders.
 * **[UNX.nvim](UNX.nvim)**: A dedicated side-panel explorer for navigating project structure, class symbols, and performance insights.
 * **[UDB.nvim](UDB.nvim)**: A debugger bridge for Unreal Engine (wraps nvim-dap).
+* **[blink-cmp-unreal](blink-cmp-unreal)**: A completion source for blink-cmp, providing intelligent suggestions for Unreal Engine C++.
 
-* **[neo-tree-unl.nvim](neo-tree-unl.nvim)**: An IDE-like project explorer integration for `neo-tree.nvim`.
 * **(Dependencies)**: Includes parsers like [tree-sitter-unreal-cpp](tree-sitter-unreal-cpp) and [tree-sitter-unreal-shader](tree-sitter-unreal-shader) for accurate code parsing.
 
 ### Getting Started

@@ -17,7 +17,6 @@ The main advantage of this wrapper plugin is that you only need to add `UnrealDe
           * [fzf-lua](https://github.com/ibhagwan/fzf-lua)
       * **UI (Tree View):**
           * [**neo-tree.nvim**](https://github.com/nvim-neo-tree/neo-tree.nvim)
-          * [**neo-tree-unl.nvim**](https://github.com/taku25/neo-tree-unl.nvim) (**Required** to use `:UEP tree`, `:UEP module_tree` commands)
 
 ### Using lazy.nvim
 
@@ -36,7 +35,11 @@ return {
         "nvim-telescope/telescope.nvim",
 
         -- Core UnrealDev plugins
-        { 'taku25/UNL.nvim', lazy=false}, -- Required
+        { 
+            'taku25/UNL.nvim', 
+            lazy=false,
+            build = "cargo build --release --manifest-path scanner/Cargo.toml"
+        }, -- Required
         {
            'taku25/UEP.nvim',
             dependencies = {
@@ -95,61 +98,65 @@ return {
 }
 ```
 
-neo-tree-unl sample
+### blink-cmp (Optional but Recommended)
+
+Add this configuration to enable intelligent Unreal Engine C++ completion.
 
 ```lua
-  { -- neo-tree main
-    "nvim-neo-tree/neo-tree.nvim",
-    branch = "v3.x",
-    dependencies = {
-      "nvim-lua/plenary.nvim",
-      "MunifTanjim/nui.nvim",
-      "nvim-tree/nvim-web-devicons",
-      {
-          'taku25/neo-tree-unl.nvim'
-          dependencies = {
-            'taku25/UNL.nvim'
+{ -- Autocompletion
+  'saghen/blink.cmp',
+  build = 'cargo build --release',
+  lazy = true,
+  event = { "InsertEnter", "CmdLineEnter" },
+  dependencies = {
+    "rafamadriz/friendly-snippets",
+    {
+        "L3MON4D3/LuaSnip",
+         config = function()
+            require("luasnip.loaders.from_vscode").lazy_load()
+          end,
+    },
+    "folke/lazydev.nvim",
+    {
+        'taku25/blink-cmp-unreal',
+    },
+  },
+  opts = {
+      keymap = {
+        preset = "super-tab",
+      },
+      completion = {
+        trigger = {
+            show_in_snippet = false,
+        },
+        list = {
+            selection = {
+                preselect = false
+            },
+        },
+        documentation = {
+          auto_show = true
+        }
+      },
+      sources = {
+          default = {
+              "snippets", "lsp", "path", "buffer", "lazydev", "unreal",
+          },
+          providers = {
+              lazydev = {
+                name = "LazyDev",
+                module = "lazydev.integrations.blink",
+                score_offset = 100,
+              },
+             unreal = {
+                module = 'blink-cmp-unreal',
+                name = 'unreal',
+                score_offset = 10,
+             },
           },
       },
-    },
-    cmd = {
-        "Neotree",
-    },
-    -- lazy=false,
-    opts = {
-      filesystem = {
-        hijack_netrw_behavior = "open_current",
-      },
-      open_files_do_not_replace_types = {
-        "terminal",
-        "Trouble",
-        "qf",
-        "edgy",
-        "ulg-trace",
-        "ulg-general-log",
-        "unreal-log",
-        "dap_repl",
-        "dapui_console",
-        "dapui_watches",
-        "dapui_stacks",
-        "dapui_breakpoints",
-        "dapui_scopes",
-      }, -- when opening files, do not use windows containing these filetypes or buftypes
-      sources = {
-        "filesystem",
-        "buffers",
-        "git_status",
-        "neo-tree.sources.uproject",
-        "neo-tree.sources.insights",
-      },
-      source_selector = {
-        winbar = true,
-        sources = {
-          { source = "filesystem", display_name = "filesystem" },
-          { source = "uproject", display_name = "uproject" },
-          { source = "insights", display_name = "insights" },
-        },
-      },
-    },
-  }
+      snippets = { preset = "luasnip" },
+  },
+  opts_extend = { "sources.default" },
+}
 ```
