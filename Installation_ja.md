@@ -44,9 +44,6 @@ return {
         }, -- 必須
         {
            'taku25/UEP.nvim',
-            dependencies = {
-              'kkharji/sqlite.lua',
-            },
         }, 
         'taku25/UBT.nvim',
         'taku25/UCM.nvim',
