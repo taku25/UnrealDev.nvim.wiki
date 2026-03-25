@@ -46,7 +46,13 @@ return {
         'taku25/UCM.nvim',
         'taku25/USH.nvim',
         'taku25/ULG.nvim',
-        'taku25/UNX.nvim',
+        {
+            'taku25/UNX.nvim', -- Logical View 
+            dependencies = {
+              "MunifTanjim/nui.nvim",
+              "nvim-tree/nvim-web-devicons",
+            },
+        },
 
         -- Syntax and Parsers
         { 'taku25/USX.nvim', lazy=false }, -- Syntax highlighting
