@@ -1,6 +1,6 @@
 # tree-sitter-unreal-cpp
 
-**tree-sitter-unreal-cpp** は、`nvim-treesitter` と連携し、Unreal C++ 固有のマクロ（`UCLASS`, `UFUNCTION` など）を正確に解析するためのパーサーです。
+**tree-sitter-unreal-cpp** は、[`tree-sitter-manager`](https://github.com/romus204/tree-sitter-manager.nvim) と連携し、Unreal C++ 固有のマクロ（`UCLASS`, `UFUNCTION` など）を正確に解析するためのパーサーです。
 
 [ここに UFUNCTION マクロなどが正しくハイライトされているスクリーンショットを挿入]
 

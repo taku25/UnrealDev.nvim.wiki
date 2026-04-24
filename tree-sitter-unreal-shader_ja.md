@@ -1,6 +1,6 @@
 # tree-sitter-unreal-shader
 
-**tree-sitter-unreal-shader** は、`nvim-treesitter` と連携し、Unreal Engine のシェーダーファイル（`.ush`, `.usf`）を解析するためのパーサーです。
+**tree-sitter-unreal-shader** は、[`tree-sitter-manager`](https://github.com/romus204/tree-sitter-manager.nvim) と連携し、Unreal Engine のシェーダーファイル（`.ush`, `.usf`）を解析するためのパーサーです。
 
 ## 💡 主な機能
 

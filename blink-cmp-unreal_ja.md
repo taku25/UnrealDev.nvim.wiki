@@ -23,7 +23,7 @@
 
 *   [blink.cmp](https://github.com/saghen/blink.cmp)
 *   [UEP.nvim](UEP.nvim_ja) (および `UNL.nvim`、`sqlite.lua` を含むその依存関係)
-*   [tree-sitter-unreal-cpp](tree-sitter-unreal-cpp_ja) (`nvim-treesitter` で設定済みであること)
+*   [tree-sitter-unreal-cpp](tree-sitter-unreal-cpp_ja) (`tree-sitter-manager` で設定済みであること)
 
 ## 🚀 インストールと設定
 

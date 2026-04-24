@@ -1,6 +1,6 @@
 # tree-sitter-unreal-shader
 
-**tree-sitter-unreal-shader** is a parser for `nvim-treesitter` for parsing Unreal Engine shader files (`.ush`, `.usf`).
+**tree-sitter-unreal-shader** is a Tree-sitter parser (used with [`tree-sitter-manager`](https://github.com/romus204/tree-sitter-manager.nvim)) for parsing Unreal Engine shader files (`.ush`, `.usf`).
 
 ## 💡 Key Features
 
